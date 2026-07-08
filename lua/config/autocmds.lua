@@ -9,7 +9,7 @@
 
 vim.filetype.add({
   extension = {
-    cuh = "cuda",
-    cu  = "cuda",
+    cuh = "cpp",
+    cu  = "cpp",
   },
 })
